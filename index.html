@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>獎學金 — 隱私權政策與使用支援 | Scholarship Privacy &amp; Support</title>
+  <style>
+    :root {
+      --paper: #FFFDF7;
+      --surface: #FAF6EC;
+      --wash: #F2ECDC;
+      --ink: #1B2A22;
+      --sub: #5A6B61;
+      --action: #204A37;
+      --gold: #C9A34E;
+      --rule: #E4DEC8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .hero {
+      background: radial-gradient(circle at 95% 110%, #2C5F47, #204A37 70%);
+      color: #FFFDF7;
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      color: #DFC78A;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-family: "Songti TC", "Noto Serif TC", Georgia, serif;
+      font-size: 28px;
+      letter-spacing: 1.5px;
+    }
+    .hero p {
+      margin: 0;
+      color: #DCE8E0;
+      font-size: 14px;
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .lang-btn {
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--action);
+      color: #FFFDF7;
+      border-color: var(--action);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--action);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card h3 {
+      margin: 16px 0 6px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .card p, .card li {
+      font-size: 14.5px;
+      color: var(--ink);
+      margin: 6px 0;
+    }
+    .card ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .badge {
+      display: inline-block;
+      background: #E7F0EA;
+      color: var(--action);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-right: 6px;
+    }
+    a { color: var(--action); font-weight: 600; }
+    .footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--sub);
+      margin-top: 28px;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="lang-bar">
+      <button class="lang-btn active" id="btn-zh" onclick="setLang('zh')">繁體中文</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <div data-lang="zh">
+      <div class="hero">
+        <div class="eyebrow">GROWTH ALBUM · SCHOLARSHIP</div>
+        <h1>獎學金 — 孩子學習成長相簿</h1>
+        <p>完全離線、安全保存在您本機的家庭與班級獎學金紀錄工具。</p>
+      </div>
+
+      <div class="card" id="privacy">
+        <h2>隱私權政策（Privacy Policy）</h2>
+        <p><span class="badge">完全離線</span><span class="badge">零個資蒐集</span><span class="badge">無廣告無追蹤</span></p>
+        <p>最後更新日期：2026 年 11 月 26 日</p>
+        <h3>1. 資料儲存方式</h3>
+        <p>「獎學金」App（Bundle ID：<code>com.growthalbum.scholarship</code>）為純本機離線應用程式。您建立的所有學生檔案、成績紀錄、獎學金辦法、發放紀錄與成長照片，<strong>全數僅儲存於您個人的手機或平板裝置內部空間</strong>，絕不會上傳至開發者或任何第三方伺服器。</p>
+        <h3>2. 我們不蒐集任何個人資料</h3>
+        <ul>
+          <li>本 App 不要求註冊帳號或登入。</li>
+          <li>本 App 不包含任何廣告 SDK、分析追蹤工具或第三方資料蒐集程式碼。</li>
+          <li>我們無法存取、檢視或復原您裝置上的任何資料或照片。</li>
+        </ul>
+        <h3>3. 裝置權限說明</h3>
+        <ul>
+          <li><strong>相機權限</strong>：僅於您主動點擊「拍攝照片」時，用來拍攝學生代表照或領獎成長紀念照。</li>
+          <li><strong>相簿權限</strong>：僅於您主動點擊「從相簿選取」時，用來匯入您指定的單張照片並進行裁切與壓縮保存。</li>
+          <li><strong>檔案與分享功能</strong>：僅於您主動點擊「匯出備份」或「匯入還原」時，用來建立或讀取您所選擇的本機 <code>.zip</code> 備份檔。</li>
+        </ul>
+        <h3>4. 資料備份與刪除</h3>
+        <p>您可隨時透過 App 內的「設定 → 匯出備份」將資料與照片打包為單一 <code>.zip</code> 備份檔自行保存；亦可隨時在 App 內刪除單筆紀錄、學生檔案，或直接解除安裝 App 徹底清除本機所有資料。</p>
+      </div>
+
+      <div class="card" id="support">
+        <h2>使用支援與常見問題（Support）</h2>
+        <h3>Q1：如何快速體驗所有功能？</h3>
+        <p>首次開啟時可點選「載入示範資料（林予安）」，系統會自動建立完整的跨學程範例成績、走勢圖與獎金紀錄，體驗完成後可隨時在「設定」頁一鍵徹底刪除。</p>
+        <h3>Q2：換新手機時資料怎麼轉移？</h3>
+        <p>到舊手機的「設定 → 本機備份與換機還原 → 匯出備份」產生 <code>.zip</code> 檔並傳至新手機，再於新手機點「匯入還原」即可完整還原所有規則、學生、成績與照片。</p>
+        <h3>Q3：聯絡我們</h3>
+        <p>若您有任何使用問題、功能建議或隱私權相關詢問，歡迎來信至：<a href="mailto:goingclaw@gmail.com">goingclaw@gmail.com</a></p>
+      </div>
+
+      <div class="footer">© 2026 Growth Album · Scholarship App (com.growthalbum.scholarship)</div>
+    </div>
+
+    <div data-lang="en">
+      <div class="hero">
+        <div class="eyebrow">GROWTH ALBUM · SCHOLARSHIP</div>
+        <h1>Scholarship — Student Growth Album</h1>
+        <p>An offline-first family &amp; classroom scholarship tracker stored privately on your device.</p>
+      </div>
+
+      <div class="card" id="privacy-en">
+        <h2>Privacy Policy</h2>
+        <p><span class="badge">100% Offline</span><span class="badge">Zero Data Collection</span><span class="badge">No Ads or Tracking</span></p>
+        <p>Last Updated: November 26, 2026</p>
+        <h3>1. Local-Only Storage</h3>
+        <p>The Scholarship app (<code>com.growthalbum.scholarship</code>) operates entirely offline. All student profiles, exam scores, scholarship rules, reward records, and photos are stored <strong>exclusively on your local device</strong> and are never transmitted to any developer or third-party server.</p>
+        <h3>2. No Personal Data Collected</h3>
+        <ul>
+          <li>No account registration or login is required.</li>
+          <li>No advertising SDKs, analytics trackers, or third-party telemetry are included.</li>
+          <li>The developer cannot access, view, or recover your data or photos.</li>
+        </ul>
+        <h3>3. Device Permissions</h3>
+        <ul>
+          <li><strong>Camera</strong>: Used only when you explicitly choose to take a student portrait or award milestone photo.</li>
+          <li><strong>Photo Library</strong>: Used only when you explicitly select a photo to crop and save inside the app.</li>
+          <li><strong>Files &amp; Share Sheet</strong>: Used only when you initiate a local <code>.zip</code> backup export or restore.</li>
+        </ul>
+        <h3>4. Backup &amp; Deletion</h3>
+        <p>You can export all data and photos as a single local <code>.zip</code> archive at any time under Settings, or delete records/uninstall the app to permanently remove all local data.</p>
+      </div>
+
+      <div class="card" id="support-en">
+        <h2>Support &amp; Contact</h2>
+        <p>For questions, feedback, or privacy inquiries, please contact us at: <a href="mailto:goingclaw@gmail.com">goingclaw@gmail.com</a></p>
+      </div>
+
+      <div class="footer">© 2026 Growth Album · Scholarship App (com.growthalbum.scholarship)</div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
