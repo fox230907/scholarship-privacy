@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>獎學金 — 隱私權政策與使用支援 | Scholarship Privacy &amp; Support</title>
+  <title>拾光成長｜隱私權政策與使用支援 | Grow Story Privacy &amp; Support</title>
   <style>
     :root {
       --paper: #FFFDF7;
@@ -16,6 +16,7 @@
       --rule: #E4DEC8;
     }
     * { box-sizing: border-box; }
+    p, li, code { overflow-wrap: anywhere; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
@@ -115,7 +116,6 @@
       margin-right: 6px;
     }
     a { color: var(--action); font-weight: 600; }
-    a[href^="mailto:"] { overflow-wrap: anywhere; }
     .footer {
       text-align: center;
       font-size: 12.5px;
@@ -136,94 +136,117 @@
 
     <div data-lang="zh">
       <div class="hero">
-        <div class="eyebrow">GROWTH ALBUM · SCHOLARSHIP</div>
-        <h1>獎學金 — 孩子學習成長相簿</h1>
-        <p>可離線使用的家庭與班級獎學金紀錄工具。</p>
+        <div class="eyebrow">GROW STORY</div>
+        <h1>拾光成長</h1>
+        <p>珍藏每一位家人的成長與回憶。</p>
       </div>
 
       <div class="card" id="privacy">
         <h2>隱私權政策（Privacy Policy）</h2>
         <p><span class="badge">離線使用與本機儲存</span><span class="badge">無廣告無追蹤</span></p>
-        <p>最後更新日期：2026 年 12 月 29 日</p>
+        <p>更新於 2026 年 12 月 30 日</p>
+        <p>「拾光成長」原名「成長紀錄獎學金」。以下以 2.0 版為主。若您仍使用 1.0 版，學生資料、成績與照片同樣存於本機，系統備份可能另存副本。舊版未提供寵物、草稿及「最近刪除」，請在刪除或換機前另存備份。</p>
         <h3>1. 本機儲存與系統備份</h3>
-        <p>「成長紀錄獎學金」App（Bundle ID：<code>com.growthalbum.scholarship</code>）將學生檔案、成績、獎學金辦法、發放紀錄與照片儲存在裝置上的 App 內。核心功能可離線使用。App 不會自動將這些資料傳給開發者。若您開啟 iCloud 裝置備份，iOS 可能將 App 資料納入備份。</p>
+        <p>「拾光成長」<code>com.growthalbum.scholarship</code> 將學生資料（含選填生日）、就學經歷、成績、獎勵辦法、發放紀錄、寵物檔案、生日與到家日、打賞、支出金額及用途、成長故事、寄語和照片存放在本機。記錄、查閱、製卡和本機備份可離線使用。App 不提供雲端備份或家族同步，也不會主動把家庭紀錄傳給開發者。</p>
+        <p>裝置的系統備份、換機工具和您自行選用的檔案服務，可能依平台與設定另存資料。請勿假設換機就能取回所有照片、最近刪除或本機復原點。手機損壞、遺失或移除 App 都可能失去本機資料。</p>
         <h3>2. 開發者如何處理資料</h3>
         <ul>
           <li>本 App 不要求註冊帳號或登入。</li>
-          <li>本 App 不包含任何廣告 SDK、分析追蹤工具或第三方資料蒐集程式碼。</li>
+          <li>App 不含廣告，也不使用家庭資料進行追蹤。購買、查詢商品及恢復購買由 Apple 或 Google 的商店服務處理，需使用商店帳號與網路。備份不含購買資格。</li>
           <li>開發者不會從 App 接收、讀取或復原您儲存的資料與照片。若您主動來信，您提供的聯絡資料與內容會保留在支援信箱，供處理問題與後續聯繫。您可來信請求刪除來信所提供的個人資料。</li>
         </ul>
         <h3>3. 裝置權限說明</h3>
         <ul>
-          <li><strong>相機權限</strong>：僅於您主動點擊「拍攝照片」時，用來拍攝學生代表照或領獎成長紀念照。</li>
-          <li><strong>相簿</strong>：您可選取指定照片匯入 App，也可將分享卡存入相簿。</li>
+          <li>您選擇拍攝時才會使用相機，用途包括代表照、成長紀錄和領獎照片。</li>
+          <li>您可從系統相簿選取照片，或授權將圖卡存入相簿。拒絕權限仍可記錄文字。</li>
           <li>您可在裝置的設定中管理或撤銷相機及相簿權限。</li>
+          <li>「保護學生檔案」預設關閉。開啟或關閉保護時，裝置會驗證您的身分。開啟後，編輯既有學生檔案或存取其草稿也須驗證。App 不會取得您的臉部、指紋或解鎖密碼。此功能不鎖住寵物檔案及日常瀏覽，也不會加密匯出檔案。保護設定不隨 App 的 ZIP 備份移轉。</li>
         </ul>
         <h3>4. 分享、匯出與還原</h3>
-        <p>分享卡圖片可能含學生姓名、成績、照片或獎金。「設定 → 匯出備份」會將 App 資料與照片打包成未加密的 <code>.zip</code> 檔。您可用系統分享選單選擇檔案位置、雲端服務或接收者，也可從檔案選取 ZIP 來還原。分享或存入雲端後，副本由您選擇的服務或接收者保管。</p>
+        <p>分享前請逐頁查看圖卡。姓名、照片、成績、獎勵及寄語可能讓人認出孩子。圖卡會移除照片的定位等隱藏資訊，照片裡的臉孔、制服或文字仍可能透露身分。</p>
+        <p>「設定 → 備份與還原」使用系統選擇器另存 ZIP，可能包含所有成員的資料、寄語與基金紀錄。舊照片可能保留拍攝地點。完整備份和救援副本都未加密，拿到的人可能讀取。請存到手機以外的私人位置，不要把整份備份當成圖卡傳送。</p>
+        <p>救援副本列出缺少的照片，僅保存可讀內容，不算完整備份。用「匯入並合併」先比較兩邊的資料，確認差異後才寫入。另存或分享後，副本由您、您所選的服務或接收者保管。</p>
         <h3>5. 保留與刪除</h3>
-        <p>資料會保留在 App 內，直到您刪除學生檔案、紀錄或刪除 App。這些操作不會一併刪除已匯出的 ZIP、相簿圖片、接收者的副本或系統備份。請到原保存位置或備份設定管理這些副本。</p>
+        <p>刪除單筆成長紀錄後，可在「最近刪除」保留 30 天。刪除整位成員或整場考試時，相關紀錄不會逐筆移入這裡。相簿保留必要的比對資訊，避免舊檔讓已刪紀錄自動出現。</p>
+        <p>離開有修改的紀錄表單時，App 會嘗試保存本機草稿，存妥後可在「設定 → 未完成的草稿」接續。最後一次修改存妥後保留 7 天，只看不延長。舊草稿從首次開啟支援版本起算。到期清理只移除已到期的草稿及沒有其他引用的草稿照片副本，手機原照及正式紀錄不受影響。一次性分享圖卡不存草稿，修改後離開會先詢問。草稿不入帳，不包含在完整備份或救援副本中。換機前請先正式儲存，再另存備份。相簿啟動診斷只在本機保留最近 50 筆時間、版本、階段、次數及結果，不自動上傳。</p>
+        <p>本機復原點只保留一份，切換會整體回到指定時間的正式資料。復原點一旦被替換，就無法再回到該版本。手動備份不包含最近刪除、本機復原點或草稿。刪除本機內容不會刪掉已另存的 ZIP、相簿圖片、接收者副本或系統備份，請在各保存位置分別管理。</p>
       </div>
 
       <div class="card" id="support">
         <h2>使用支援與常見問題（Support）</h2>
-        <h3>Q1：如何快速體驗所有功能？</h3>
-        <p>首次開啟時可點選「載入示範資料（林予安）」，系統會自動建立完整的跨學程範例成績、走勢圖與獎金紀錄，體驗完成後可隨時在「設定」頁一鍵徹底刪除。</p>
-        <h3>Q2：換新手機時資料怎麼轉移？</h3>
-        <p>到舊手機的「設定 → 本機備份與換機還原 → 匯出備份」產生 <code>.zip</code> 檔並傳至新手機，再於新手機點「匯入還原」即可完整還原所有規則、學生、成績與照片。</p>
-        <h3>Q3：聯絡我們</h3>
-        <p>若您有任何使用問題、功能建議或隱私權相關詢問，歡迎來信至：<a href="mailto:support.chiefandrookie@gmail.com">support.chiefandrookie@gmail.com</a></p>
+        <h3>如何先試用？</h3>
+        <p>在「成員」點進個人頁再記錄成長或成績。點寵物頁的「成長基金」可新增或查看支出。選「載入示範資料」可翻看林安安與阿財的成長時間軸、寵物基金、成績走勢、獎勵並試看圖卡。寵物基金僅供記錄，沒有實際金流，圖卡不含基金餘額與支出。示範資料唯讀，可在設定移除。舊版示範若混有您的紀錄，請先核對歸屬。</p>
+        <h3>哪些功能需要買斷？</h3>
+        <p>免費可建立 5 位學生、2 隻寵物，每位學生可記錄 3 場考試，每位成員 10 筆成長。圖卡都可預覽。「典藏紀念」與「榮耀獎狀」可免費分享。「成長明信片」、「寫給孩子的信」（或「寫給牠的信」）與「多照片拼貼」的輸出及新增自訂分類需買斷。原平台可用原商店帳號恢復購買，換平台不移轉買斷資格。</p>
+        <h3>怎麼換手機？</h3>
+        <p>在舊手機選「設定 → 備份與還原 → 匯出完整備份」，另存到手機以外的私人位置。若顯示待確認，點「檢查這份備份」選回剛才的檔案。舊示範混有自己的紀錄時，先在原機核對歸屬並重新匯出。新手機用「匯入並合併」核對 ZIP。免費版若遇到備份或合併結果超過額度，會整批停止匯入。即使只是選回自己的備份，也可能看到解鎖提示。只想驗讀檔案，請選「檢查這份備份」。同平台的「恢復購買」只能取回買斷資格，搬移資料仍需匯入備份。請先確認孩子、紀錄、照片與獎勵完整，再處理舊手機。</p>
+        <h3>如何聯絡我們？</h3>
+        <p>請來信 <a href="mailto:support.chiefandrookie@gmail.com">support.chiefandrookie@gmail.com</a>。說明問題時請勿附上孩子的個資或完整備份。</p>
       </div>
 
-      <div class="footer">© 2026 Growth Album · Scholarship App (com.growthalbum.scholarship)</div>
+      <div class="footer">© 2026 Grow Story (com.growthalbum.scholarship)</div>
     </div>
 
     <div data-lang="en">
       <div class="hero">
-        <div class="eyebrow">GROWTH ALBUM · SCHOLARSHIP</div>
-        <h1>Scholarship — Student Growth Album</h1>
-        <p>An offline scholarship tracker for families and classrooms.</p>
+        <div class="eyebrow">GROW STORY</div>
+        <h1>Grow Story</h1>
+        <p>Keep a local journal of milestones, photos and memories for children and pets.</p>
       </div>
 
       <div class="card" id="privacy-en">
         <h2>Privacy Policy</h2>
         <p><span class="badge">Offline Use &amp; Local Storage</span><span class="badge">No Ads or Tracking</span></p>
-        <p>Last Updated: December 29, 2026</p>
+        <p>Updated December 30, 2026</p>
+        <p>Grow Story was previously called 成長紀錄獎學金. This page describes version 2.0. Version 1.0 also stores student profiles, scores and photos locally, and system backups may include copies. Version 1.0 has no pet profiles, drafts or Recently Deleted. Back up your records before deleting data or changing devices.</p>
         <h3>1. Local Storage and System Backups</h3>
-        <p>The Scholarship app (<code>com.growthalbum.scholarship</code>) stores student profiles, exam scores, scholarship rules, payout records, and photos in the app on your device. Core features work offline. The app does not automatically send this data to the developer. If iCloud device backup is enabled, iOS may include app data in the backup.</p>
+        <p>The app (<code>com.growthalbum.scholarship</code>) stores student profiles (including optional dates of birth), school history, exam results, reward rules, payments, pet profiles, birthdays, arrival dates, tips, expense amounts and purposes, stories, messages and photos on your device. Recording, reading, creating cards and making local backups work offline. The app provides no cloud backup or family sync. It does not automatically send your records to the developer.</p>
+        <p>System backups, device transfers and any file services you choose depend on your platform and settings. A transfer may omit photos, recently deleted items or the restore point. A lost or damaged device or an app removal may result in data loss.</p>
         <h3>2. How the Developer Handles Data</h3>
         <ul>
           <li>No account registration or login is required.</li>
-          <li>No advertising SDKs, analytics trackers, or third-party telemetry are included.</li>
+          <li>The app has no ads and does not track families. Apple or Google handles product queries, purchases and purchase restoration through the store. These operations require a store account and a network connection. A ZIP file cannot transfer a purchase.</li>
           <li>The developer does not receive, read, or recover the data or photos you store in the app. If you email support, the contact details and information you provide are kept in the support mailbox to respond and follow up. You may email support to request deletion of personal data you provided in that correspondence.</li>
         </ul>
         <h3>3. Device Permissions</h3>
         <ul>
-          <li><strong>Camera</strong>: Used only when you explicitly choose to take a student portrait or award milestone photo.</li>
-          <li><strong>Photo Library</strong>: You can select a photo to import or save a share card to your library.</li>
+          <li>The app uses your camera only when you choose to take a profile, milestone or award photo.</li>
+          <li>You can choose photos or allow the app to save a card to your library. You can still enter text without granting photo access.</li>
           <li>You can manage or revoke camera and photo permissions in your device settings.</li>
+          <li>Optional student profile protection is off by default. The device verifies your identity when switching protection on or off. When enabled, verification is required to edit existing students and open their profile drafts. Pet profiles are outside this lock. The app does not receive your face data, fingerprints, or passcode. This setting leaves everyday viewing accessible and does not encrypt exports. The app’s ZIP backups do not transfer this setting.</li>
         </ul>
         <h3>4. Sharing, Export, and Restore</h3>
-        <p>Share card images may include a student's name, scores, photo, or reward amounts. The backup option in Settings exports app data and photos in an unencrypted <code>.zip</code> file. You can choose a file location, cloud service, or recipient in the system share sheet, or select a ZIP file to restore. Copies you share or save to the cloud are held by the recipient or service you choose.</p>
+        <p>Review each card before sharing. Shared images omit location metadata, but faces, uniforms, text, school results, rewards or messages on the card can still identify a child.</p>
+        <p>Under Settings, use Backup and Restore to choose a private location off your device. Both full and rescue ZIP files are unencrypted. Anyone with a copy may be able to read all included profiles, photos, messages and pet fund entries. Older photos may retain location metadata. Share a card instead of sending a backup.</p>
+        <p>A rescue copy lists missing photos and saves only available content. It does not count as a full backup. Import and Merge lets you review differences before confirming. You, the service you select or the recipient are responsible for any copies you save or share.</p>
         <h3>5. Retention and Deletion</h3>
-        <p>Data stays in the app until you delete a student profile, record, or the app itself. These actions do not delete previously exported ZIP files, images in your photo library, copies held by recipients, or system backups. Manage those copies where you saved them or in your device's backup settings.</p>
+        <p>Recently Deleted keeps individually deleted milestones for 30 days. Removing a profile or an exam does not move it there. The app retains matching information to prevent automatic reappearance of previously deleted records.</p>
+        <p>When you leave an edited record, the app attempts to save a local draft. Saved drafts are available in Settings for seven days after the last saved edit. Viewing does not extend this period. Older drafts start their seven days at the first launch of a supporting version. Cleanup removes expired drafts and their unshared photo copies, preserving original photos and saved records. Share cards do not create drafts. You will be asked before leaving a modified card. Drafts do not change balances or enter full or rescue ZIP files. Finish and save your drafts before backing up for a new device. The app keeps up to 50 local startup diagnostics with versions, time, step, attempt and result codes. It does not upload them.</p>
+        <p>The app keeps a single local restore point. Restoring changes the entire active album to the selected version. Once replaced, the previous restore point is unavailable. ZIP files omit the restore point, recently deleted items and drafts. Manage exported ZIPs, saved images, recipients’ copies and system backups separately. Deleting local data does not delete those copies.</p>
       </div>
 
       <div class="card" id="support-en">
         <h2>Support &amp; Contact</h2>
-        <p>For questions, feedback, or privacy inquiries, please contact us at: <a href="mailto:support.chiefandrookie@gmail.com">support.chiefandrookie@gmail.com</a></p>
+        <p>Free limits are five students, two pets, three exams per student and ten memories per member. Preview all five designs. Export 典藏紀念 and 榮耀獎狀 for free. Postcards, letters and collages require a one-time unlock to export. Custom categories also require the unlock. Use the original account to restore on the same platform. Purchases do not transfer across platforms.</p>
+        <p>Resolve mixed sample records on the original device before exporting again. If delivery is uncertain, select 檢查這份備份 and reopen the same file to check it.</p>
+        <p>Pet tips and expenses are records only. No money is transferred. Cards omit pet balances and expenses. Try the read-only sample album from Members. When changing devices, export a full ZIP from the old device and preview it with Import and Merge on the new one. If the file or merged album exceeds free limits, the entire import stops on the free version, even for your own backup. Use 檢查這份備份 to check a file without importing. Restoring a purchase on the same platform restores access only. Import your backup to move your data. Verify your records, photos and rewards before retiring the old device.</p>
+        <p>Contact <a href="mailto:support.chiefandrookie@gmail.com">support.chiefandrookie@gmail.com</a> for help. Please do not include children's personal information or backup files.</p>
       </div>
 
-      <div class="footer">© 2026 Growth Album · Scholarship App (com.growthalbum.scholarship)</div>
+      <div class="footer">© 2026 Grow Story (com.growthalbum.scholarship)</div>
     </div>
   </div>
 
   <script>
     function setLang(lang) {
+      document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
       document.body.classList.toggle('en', lang === 'en');
       document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').setAttribute('aria-pressed', lang === 'zh');
+      document.getElementById('btn-en').setAttribute('aria-pressed', lang === 'en');
     }
+    setLang(['#privacy-en', '#support-en'].includes(location.hash) ? 'en' : 'zh');
   </script>
 </body>
 </html>
